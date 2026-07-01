@@ -1,0 +1,195 @@
+{
+  "heading": "G6_finding probability in case of 2 events",
+  "topics": [
+    {
+      "heading": "finding probability in case of 2 events",
+      "questions": [
+       
+   {
+  "questionNo": 1,
+  "question": "A coin is tossed and a die is rolled. What is the probability of getting Tails and an even number?",
+  "options": [
+    { "text": "20%" },
+    { "text": "33.33%" },
+    { "text": "25%" },
+    { "text": "50%" }
+  ],
+  "answer": 2,
+  "explanation": "Coin outcomes = H, T. Die even numbers = 2, 4, 6 → 3 options. Total outcomes = 2 × 6 = 12. Favorable = (T,2), (T,4), (T,6) → 3 outcomes. P = 3/12 = 1/4 = 25%."
+},
+{
+  "questionNo": 2,
+  "question": "A 4-color spinner (Red, Blue, Green, Yellow) is spun twice. What is the probability that at least one spin lands on Green?",
+  "options": [
+    { "text": "0.50" },
+    { "text": "0.43" },
+    { "text": "0.25" },
+    { "text": "0.75" }
+  ],
+  "answer": 1,
+  "explanation": "Total outcomes = 4 × 4 = 16. Outcomes with at least one Green: RG, GR, BG, GB, GG, GY, YG → 7 outcomes. Probability = 7/16 = 0.43."
+},
+{
+  "questionNo": 3,
+  "question": "Two fair dice are rolled. What is the probability that the sum is an even number?",
+  "options": [
+    { "text": "50%" },
+    { "text": "33.33%" },
+    { "text": "25%" },
+    { "text": "20%" }
+  ],
+  "answer": 0,
+  "explanation": "Total outcomes = 36. Even sums occur in 18 outcomes. P(even sum) = 18/36 = 1/2 = 50%."
+},
+{
+  "questionNo": 4,
+  "question": "Two fair coins are tossed. What is the probability of getting at least one Head?",
+  "options": [
+    { "text": "0.25" },
+    { "text": "0.5" },
+    { "text": "0.75" },
+    { "text": "0.5" }
+  ],
+  "answer": 2,
+  "explanation": "Sample space: {HH, HT, TH, TT} → 4 total outcomes. Favorable: HH, HT, TH = 3 outcomes. P = 3/4 = 0.75."
+},
+{
+  "questionNo": 5,
+  "question": "Two fair dice are rolled. What is the probability that the product of the numbers is less than 10?",
+  "options": [
+    { "fraction": { "numerator": "10", "denominator": "36" } },
+    { "fraction": { "numerator": "12", "denominator": "36" } },
+    { "fraction": { "numerator": "17", "denominator": "36" } },
+    { "fraction": { "numerator": "9", "denominator": "36" } }
+  ],
+  "answer": 2,
+  "explanation": "Total sample space = 36. Pairs with product < 10 total 17 outcomes (6+4+3+2+1+1). So P(product < 10) = 17/36."
+},
+{
+  "questionNo": 6,
+  "question": "A spinner has 3 equal sections: Red (R), Blue (B), and Green (G). The spinner is spun twice. What is the probability of getting Red both times?",
+  "options": [
+    { "text": "0.33" },
+    { "text": "0.17" },
+    { "text": "0.11" },
+    { "text": "0.22" }
+  ],
+  "answer": 2,
+  "explanation": "Total outcomes = 3 × 3 = 9. Only RR is favourable → 1 outcome. Probability = 1/9 = 0.11."
+},
+{
+  "questionNo": 7,
+  "question": "A jar has 3 red, 4 green, and 5 blue marbles. What is the probability of picking a green or blue marble?",
+  "options": [
+    { "text": "75%" },
+    { "text": "33.33%" },
+    { "text": "25%" },
+    { "text": "20%" }
+  ],
+  "answer": 0,
+  "explanation": "Green = 4, Blue = 5, Total = 12. P = (4+5)/12 = 9/12 = 3/4 = 75%."
+},
+{
+  "questionNo": 8,
+  "question": "A die is rolled and a coin is tossed.<br><br>What is the probability of getting a 1 and a Head?",
+  "options": [
+    { "text": "0.083" },
+    { "text": "0.167" },
+    { "text": "0.5" },
+    { "text": "0.028" }
+  ],
+  "answer": 0,
+  "explanation": "Total outcomes = 2 × 6 = 12. Favourable outcome = H1 → only 1. Probability = 1/12 ≈ 0.083."
+},
+{
+  "questionNo": 9,
+  "question": "This spinner is spun, and a die is rolled.<br><br>What is the probability of landing on blue and rolling a 2?",
+  "image": "./assests/images/question/17.png",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "1", "denominator": "6" } },
+    { "fraction": { "numerator": "1", "denominator": "14" } },
+    { "fraction": { "numerator": "1", "denominator": "24" } }
+  ],
+  "answer": 3,
+  "explanation": "Spinner: R, B, G, Y. Die: 1–6. Total outcomes = 4 × 6 = 24. Favourable outcome = B2 → only 1. Probability = 1/24."
+},
+{
+  "questionNo": 10,
+  "question": "Two fair dice are rolled. What is the probability that the first die shows a number smaller than the second die?",
+  "options": [
+    { "fraction": { "numerator": "15", "denominator": "36" } },
+    { "fraction": { "numerator": "6", "denominator": "36" } },
+    { "fraction": { "numerator": "10", "denominator": "36" } },
+    { "fraction": { "numerator": "21", "denominator": "36" } }
+  ],
+  "answer": 0,
+  "explanation": "Total outcomes = 6 × 6 = 36. Favourable outcomes where first < second = 5+4+3+2+1 = 15. Probability = 15/36."
+},
+{
+  "questionNo": 11,
+  "question": "What is the probability of randomly choosing a student who is a girl and likes dogs?",
+  "image": "./assests/images/question/27.png",
+  "options": [
+    { "fraction": { "numerator": "5", "denominator": "22" } },
+    { "fraction": { "numerator": "3", "denominator": "11" } },
+    { "fraction": { "numerator": "1", "denominator": "2" } },
+    { "fraction": { "numerator": "2", "denominator": "11" } }
+  ],
+  "answer": 3,
+  "explanation": "There are 4 girls who like dogs. Total students = 22. So probability = 4/22 = 2/11."
+},
+{
+  "questionNo": 12,
+  "question": "The table shows the number of students who brought different types of lunch.<br><br>What is the probability of randomly choosing a student who is a boy and brought pasta?",
+  "image": "./assests/images/question/32.png",
+  "options": [
+    { "fraction": { "numerator": "2", "denominator": "9" } },
+    { "fraction": { "numerator": "3", "denominator": "20" } },
+    { "fraction": { "numerator": "4", "denominator": "11" } },
+    { "fraction": { "numerator": "1", "denominator": "5" } }
+  ],
+  "answer": 1,
+  "explanation": "Boys who brought pasta = 3. Total students = 20. Probability = 3/20."
+},
+{
+  "questionNo": 13,
+  "question": "The table shows the favorite pets of children.<br><br>What is the probability of selecting a boy who likes rabbits?",
+  "image": "./assests/images/question/37.png",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "18" } },
+    { "fraction": { "numerator": "1", "denominator": "6" } },
+    { "fraction": { "numerator": "3", "denominator": "9" } },
+    { "fraction": { "numerator": "1", "denominator": "3" } }
+  ],
+  "answer": 0,
+  "explanation": "Boys who like rabbits = 1. Total students = 18. Probability = 1/18."
+},
+{
+  "questionNo": 14,
+  "question": ["Picking a marble, replacing it, and then picking another marble is a(n) ___dropdown___ event."],
+  "dropdown": [["Independent", "Dependent"]],
+  "correct": ["Independent"],
+  "explanation": "Since the first marble is replaced, the total number of marbles stays the same, so the probability of the second pick is not affected by the first pick, making the events independent."
+},
+{
+  "questionNo": 15,
+  "question": ["A bag contains 7 blue marbles and 5 red marbles.<br><br>One blue marble is picked and not replaced. What is the probability that the next marble picked is blue?<br><br>",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["6", "11"],
+  "explanation": "After removing one blue marble: Blue marbles left = 6, Red marbles = 5, Total marbles left = 11. So P(Blue) = 6/11."
+},
+{
+  "questionNo": 16,
+  "question": ["A card is drawn from a deck and not replaced before another card is drawn. These events are ___dropdown___."],
+  "dropdown": [["Independent", "Dependent"]],
+  "correct": ["Dependent"],
+  "explanation": "Since the first card is not replaced, the number of cards remaining changes, so the probability of the second draw depends on the first draw, making the events dependent."
+}
+
+      ]
+    }
+  ]
+}
